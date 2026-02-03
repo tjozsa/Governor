@@ -4,6 +4,14 @@
 
 **Governor** is a high-performance asynchronous crawler designed to demonstrate the power (and constraints) of modern Python concurrency. This lab focuses on transitioning from "scripting" to "systems engineering."
 
+## How I run it
+```
+python3 -m venv governor
+source governor/bin/activate
+...
+deactivate
+```
+
 ### 🛠 Core Objectives
 * **Concurrency Primitives:** Deep dive into the `asyncio` Event Loop and the Reactor Pattern.
 * **Flow Control:** Implementation of a "Leaky Bucket" rate-limiter to manage request pressure.
